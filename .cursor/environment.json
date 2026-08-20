@@ -1,0 +1,8 @@
+{
+  "name": "AI Briefing",
+  "user": "ubuntu",
+  "install": "python3 -m pip install --user -r requirements.txt; if [ -f ../BBV-Daily-Intel-RFP/requirements.txt ]; then python3 -m pip install --user -r ../BBV-Daily-Intel-RFP/requirements.txt; fi",
+  "repositoryDependencies": [
+    "github.com/acampbell45/BBV-Daily-Intel-RFP"
+  ]
+}
